@@ -1,0 +1,9 @@
+<idea-plugin>
+    <id>com.github.mlangc.copysimplyreference</id>
+    <name>Copy Simple Reference</name>
+    <vendor email="m.langer798@gmail.com">mlangc</vendor>
+
+    <description><![CDATA[
+        Adds a "Copy Simple Reference" action for Java symbols.
+    ]]></description>
+</idea-plugin>
