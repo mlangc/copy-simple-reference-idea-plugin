@@ -2,8 +2,19 @@
     <id>com.github.mlangc.copysimplyreference</id>
     <name>Copy Simple Reference</name>
     <vendor email="m.langer798@gmail.com">mlangc</vendor>
+    <depends>com.intellij.modules.java</depends>
 
     <description><![CDATA[
         Adds a "Copy Simple Reference" action for Java symbols.
     ]]></description>
+
+    <actions>
+        <action
+                id="CopySimpleReference"
+                class="com.github.mlangc.copysimplyreference.CopySimpleReferenceAction"
+                text="Copy Simple Reference"
+                description="Copy reference without package prefix">
+            <add-to-group group-id="Copy.Paste.Special" anchor="after" relative-to-action="CopyReference"/>
+        </action>
+    </actions>
 </idea-plugin>

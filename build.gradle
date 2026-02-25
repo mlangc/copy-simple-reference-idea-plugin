@@ -16,7 +16,12 @@ repositories {
 dependencies {
     intellijPlatform {
         intellijIdeaCommunity('2025.1')
+        bundledPlugin('com.intellij.java')
     }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.12.0'
+    testImplementation 'org.assertj:assertj-core:3.27.3'
+    testRuntimeOnly 'junit:junit:4.13.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.12.0'
 }
 
 java {
@@ -31,4 +36,8 @@ intellijPlatform {
             sinceBuild = '251'
         }
     }
+}
+
+tasks.withType(Test).configureEach {
+    useJUnitPlatform()
 }
