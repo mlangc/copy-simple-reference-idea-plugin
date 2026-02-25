@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>com.github.mlangc.copysimplyreference</id>
+    <id>com.github.mlangc.copy.simple.reference</id>
     <name>Copy Simple Reference</name>
     <vendor email="m.langer798@gmail.com">mlangc</vendor>
     <depends>com.intellij.modules.java</depends>
@@ -11,7 +11,7 @@
     <actions>
         <action
                 id="CopySimpleReference"
-                class="com.github.mlangc.copysimplyreference.CopySimpleReferenceAction"
+                class="com.github.mlangc.copy.simple.reference.idea.plugin.CopySimpleReferenceAction"
                 text="Copy Simple Reference"
                 description="Copy reference without package prefix">
             <add-to-group group-id="Copy.Paste.Special" anchor="after" relative-to-action="CopyReference"/>

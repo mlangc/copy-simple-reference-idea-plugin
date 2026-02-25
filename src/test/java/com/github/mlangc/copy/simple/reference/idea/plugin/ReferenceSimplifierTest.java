@@ -1,4 +1,4 @@
-package com.github.mlangc.copysimplyreference;
+package com.github.mlangc.copy.simple.reference.idea.plugin;
 
 import org.junit.jupiter.api.Test;
 

@@ -1,4 +1,4 @@
-package com.github.mlangc.copysimplyreference;
+package com.github.mlangc.copy.simple.reference.idea.plugin;
 
 import java.util.regex.Pattern;
 
