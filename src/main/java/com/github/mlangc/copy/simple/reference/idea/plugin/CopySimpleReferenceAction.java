@@ -6,6 +6,7 @@ import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.actionSystem.CommonDataKeys;
 import com.intellij.openapi.actionSystem.IdeActions;
+import com.intellij.openapi.actionSystem.Presentation;
 import com.intellij.openapi.ide.CopyPasteManager;
 import com.intellij.openapi.project.DumbAwareAction;
 import com.intellij.psi.PsiClass;
@@ -36,11 +37,14 @@ public class CopySimpleReferenceAction extends DumbAwareAction {
             return;
         }
 
-        AnActionEvent delegatedEvent = AnActionEvent.createFromAnAction(
+        Presentation presentation = copyReferenceAction.getTemplatePresentation().clone();
+        AnActionEvent delegatedEvent = AnActionEvent.createEvent(
                 copyReferenceAction,
-                event.getInputEvent(),
+                event.getDataContext(),
+                presentation,
                 event.getPlace(),
-                event.getDataContext()
+                event.getUiKind(),
+                event.getInputEvent()
         );
         copyReferenceAction.actionPerformed(delegatedEvent);
 
