@@ -3,8 +3,8 @@ plugins {
     id 'org.jetbrains.intellij.platform' version '2.10.2'
 }
 
-group = 'com.github.mlangc'
-version = '0.1.0-SNAPSHOT'
+group = 'com.github.mlangc.copy.simple.reference.idea.plugin'
+version = '1.0.0-SNAPSHOT'
 
 repositories {
     mavenCentral()
